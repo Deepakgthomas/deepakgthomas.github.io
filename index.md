@@ -33,7 +33,7 @@ em, i {
 </style>
 
 ## About Me
-I am a Ph.D. student in the Department of Computer Science at Tulane University. I am interested in working on problems related to Deep Reinforcement Learning, Causal Inference, and Bayesian Networks. I obtained a Master's in Computer Science and Mechanical Engineering from Iowa State University. 
+I am a Ph.D. candidate in the Department of Computer Science at Tulane University, working on reliable AI across deep reinforcement learning, AI agents and LLM post-training. I hold Master's degrees in Computer Science and Mechanical Engineering from Iowa State University.
 
 ## Publications and Preprints
 
